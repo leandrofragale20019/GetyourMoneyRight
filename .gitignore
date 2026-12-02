@@ -29,3 +29,7 @@ Thumbs.db
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# Vite / PWA
+dev-dist/
+*.tsbuildinfo
